@@ -1,0 +1,51 @@
+# Environment
+.env
+.env.local
+.env.production
+
+# Data (runtime generated)
+data/
+*.db
+*.sqlite3
+
+# PDF storage (user uploads)
+backend/data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.venv/
+venv/
+
+# Node.js
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Docker
+.docker/
+
+# Weaviate data
+weaviate_data/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
